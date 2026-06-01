@@ -12,6 +12,7 @@
     <string name="register_title">Register</string>
     <string name="login_to_continue">Log in to continue</string>
     <string name="full_name_hint">Full Name</string>
+    <string name="phone_hint">Phone Number</string>
     <string name="confirm_password_hint">Confirm Password</string>
     <string name="round_trip">Round Trip</string>
     <string name="one_way">One Way</string>
@@ -40,6 +41,8 @@
     <string name="error_invalid_email">Invalid email format</string>
     <string name="error_password_length">Password must be at least 6 characters</string>
     <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="error_invalid_name">Name must contain only letters</string>
+    <string name="error_invalid_phone">Phone must be exactly 10 digits</string>
     <string name="error_user_not_found">User not registered</string>
     <string name="error_wrong_password">Incorrect password</string>
 </resources>
