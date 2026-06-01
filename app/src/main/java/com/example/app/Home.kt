@@ -26,5 +26,11 @@ class Home : AppCompatActivity() {
             startActivity(intent)
             finishAffinity() // Cierra todas las actividades anteriores
         }
+
+        val btnProfile = findViewById<ImageView>(R.id.btnProfile)
+        btnProfile.setOnClickListener {
+            val intent = Intent(this, ContactsActivity::class.java)
+            startActivity(intent)
+        }
     }
 }

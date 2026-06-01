@@ -45,4 +45,15 @@
     <string name="error_invalid_phone">Phone must be exactly 10 digits</string>
     <string name="error_user_not_found">User not registered</string>
     <string name="error_wrong_password">Incorrect password</string>
+    <string name="my_contacts">Mis Contactos</string>
+    <string name="name_label">Nombre</string>
+    <string name="phone_label">Teléfono</string>
+    <string name="name_hint">Ej: Juan Pérez</string>
+    <string name="phone_hint_contacts">+34 600 000 000</string>
+    <string name="add_contact">Agregar Contacto</string>
+    <string name="clear_fields">Limpiar Campos</string>
+    <string name="contact_list_header">LISTA DE CONTACTOS</string>
+    <string name="contacts_tab">Contactos</string>
+    <string name="recents_tab">Recientes</string>
+    <string name="favorites_tab">Favoritos</string>
 </resources>
